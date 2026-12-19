@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Nabarun’s Kitchen</title>
+    <link rel="icon" href="assets/tomato.svg" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <div class="wrap bar">
+        <a href="#recipes" class="brand"><img src="assets/tomato.svg" alt="" />Nabarun’s Kitchen</a>
+        <nav>
+          <a href="#recipes"><i data-icon="book"></i>Recipes</a>
+          <a href="#bookmarks"><i data-icon="bookmark"></i>Bookmarks</a>
+        </nav>
+        <button class="primary" id="add"><i data-icon="plus"></i>Add recipe</button>
+      </div>
+    </header>
+    <main class="wrap">
+      <section id="library">
+        <div class="heading">
+          <h1 id="heading">My recipes</h1>
+          <label class="search"
+            ><i data-icon="search"></i
+            ><input
+              type="search"
+              id="search"
+              aria-label="Search recipes"
+              placeholder="Search recipes..."
+              autocomplete="off"
+          /></label>
+        </div>
+        <div class="toolbar">
+          <div id="filters" aria-label="Categories"></div>
+          <label class="sort">
+            <i data-icon="sort"></i><span id="order">Newest first</span><i data-icon="down"></i>
+            <select id="sort" aria-label="Sort recipes">
+              <option>Newest first</option>
+              <option>Oldest first</option>
+              <option>Title A–Z</option>
+              <option>Quickest first</option>
+            </select>
+          </label>
+        </div>
+        <div id="grid" aria-live="polite"></div>
+      </section>
+      <article id="detail" hidden></article>
+    </main>
+    <dialog aria-labelledby="modal-title">
+      <form id="editor">
+        <div class="heading">
+          <h2 id="modal-title">Add recipe</h2>
+          <button type="button" id="close" aria-label="Close"><i data-icon="close"></i></button>
+        </div>
+        <div class="tabs">
+          <button type="button" data-mode="write">Write recipe</button>
+          <button type="button" data-mode="import">Import link</button>
+          <button type="button" data-mode="bookmark">Bookmark</button>
+        </div>
+        <label
+          >Recipe URL<input
+            type="url"
+            name="source"
+            placeholder="https://..."
+            pattern="https?://.+"
+            required
+        /></label>
+        <label>Title<input name="title" maxlength="120" required /></label>
+        <fieldset>
+          <div class="row">
+            <label>Category<select name="category"></select></label>
+            <label>Time (min)<input name="minutes" type="number" min="1" /></label>
+            <label>Servings<input name="servings" type="number" min="1" /></label>
+          </div>
+          <label
+            >Ingredients<textarea
+              name="ingredients"
+              required
+              placeholder="One ingredient per line"
+            ></textarea>
+          </label>
+          <label
+            >Instructions<textarea name="steps" required placeholder="One step per line"></textarea>
+          </label>
+        </fieldset>
+        <label
+          >Photo URL (optional)<input
+            name="image"
+            type="url"
+            placeholder="https://..."
+            pattern="https://.+"
+        /></label>
+        <p id="hint"></p>
+        <button class="primary" id="save"></button>
+      </form>
+    </dialog>
+  </body>
+</html>

@@ -1,0 +1,213 @@
+[
+  {
+    "id": "butter-chicken",
+    "date": "2026-01-09",
+    "title": "Butter Chicken",
+    "category": "Dinner",
+    "minutes": 45,
+    "servings": 4,
+    "image": "assets/butter-chicken.webp",
+    "ingredients": [
+      "600 g boneless chicken thighs, cubed",
+      "½ cup plain yogurt",
+      "1 tbsp ginger-garlic paste",
+      "2 tsp garam masala",
+      "1 tsp each Kashmiri chili powder and salt",
+      "3 tbsp butter",
+      "400 g crushed tomatoes",
+      "½ cup cream",
+      "1 tsp crushed dried fenugreek leaves"
+    ],
+    "steps": [
+      "Mix the chicken with yogurt, ginger-garlic paste, spices and salt. Refrigerate for 15 minutes.",
+      "Heat half the butter in a wide pan over medium-high heat. Brown the chicken in batches and set aside.",
+      "Add the tomatoes and remaining butter. Scrape up the browned bits and simmer for 10 minutes.",
+      "Return the chicken to the sauce. Simmer until the thickest pieces reach 74°C. Stir in cream and fenugreek, then serve with naan."
+    ]
+  },
+  {
+    "id": "pesto",
+    "date": "2026-01-08",
+    "title": "Basil Pesto Pasta",
+    "category": "Lunch",
+    "minutes": 20,
+    "servings": 2,
+    "image": "assets/pesto.webp",
+    "ingredients": [
+      "200 g farfalle",
+      "1 packed cup fresh basil",
+      "1 garlic clove",
+      "2 tbsp toasted pine nuts",
+      "¼ cup grated Parmesan",
+      "3 tbsp olive oil",
+      "1 cup halved cherry tomatoes",
+      "Salt to taste"
+    ],
+    "steps": [
+      "Boil the pasta in salted water until al dente. Reserve a mug of cooking water before draining.",
+      "Pulse the basil, garlic, nuts and cheese together. Gradually blend in the oil.",
+      "Off the heat, toss the pasta with pesto and tomatoes. Loosen with a splash of pasta water and season to taste."
+    ]
+  },
+  {
+    "id": "eggs",
+    "date": "2026-01-07",
+    "title": "Avocado & Egg Toast",
+    "category": "Breakfast",
+    "minutes": 15,
+    "servings": 1,
+    "image": "assets/eggs.webp",
+    "ingredients": [
+      "1 large egg",
+      "1 thick slice sourdough",
+      "½ ripe avocado",
+      "1 tsp lemon juice",
+      "A handful of baby spinach",
+      "Salt and cracked pepper"
+    ],
+    "steps": [
+      "Lower the egg into boiling water and simmer for 7 minutes. Chill in cold water, peel and slice.",
+      "Toast the sourdough. Slice the avocado and dress with lemon juice and salt.",
+      "Layer spinach, avocado and egg on the toast. Finish with black pepper."
+    ]
+  },
+  {
+    "id": "salad",
+    "date": "2026-01-06",
+    "title": "Rainbow Chickpea Bowl",
+    "category": "Lunch",
+    "minutes": 15,
+    "servings": 2,
+    "image": "assets/salad.webp",
+    "ingredients": [
+      "400 g can chickpeas, drained",
+      "1 avocado, sliced",
+      "2 cups mixed salad leaves",
+      "1 cup cherry tomatoes",
+      "1 diced bell pepper",
+      "½ cup shredded red cabbage",
+      "2 tbsp olive oil",
+      "1 tbsp lemon juice",
+      "½ tsp cumin and a pinch of salt"
+    ],
+    "steps": [
+      "Whisk the oil, lemon juice, cumin and salt. Toss half the dressing with the chickpeas.",
+      "Divide the leaves between two bowls. Arrange vegetables and chickpeas on top and drizzle with the remaining dressing."
+    ]
+  },
+  {
+    "id": "cookies",
+    "date": "2026-01-05",
+    "title": "Chocolate Chunk Cookies",
+    "category": "Dessert",
+    "minutes": 30,
+    "servings": 12,
+    "image": "assets/cookies.webp",
+    "ingredients": [
+      "115 g soft butter",
+      "140 g brown sugar",
+      "1 egg",
+      "1 tsp vanilla extract",
+      "180 g plain flour",
+      "½ tsp baking soda",
+      "¼ tsp salt",
+      "150 g chopped dark chocolate"
+    ],
+    "steps": [
+      "Heat the oven to 180°C. Beat butter and sugar until fluffy, then mix in egg and vanilla.",
+      "Fold in flour, baking soda, salt and chocolate. Scoop 12 mounds onto two lined baking trays, leaving room to spread.",
+      "Bake for 10–12 minutes until the edges are golden. Cool on the trays for 5 minutes."
+    ]
+  },
+  {
+    "id": "spaghetti",
+    "date": "2026-01-04",
+    "title": "Garlic Prawn Spaghetti",
+    "category": "Dinner",
+    "minutes": 25,
+    "servings": 2,
+    "image": "assets/spaghetti.webp",
+    "ingredients": [
+      "180 g spaghetti",
+      "200 g peeled raw prawns",
+      "3 cloves garlic, sliced",
+      "2 tbsp olive oil",
+      "½ tsp chili flakes",
+      "200 g cherry tomatoes",
+      "2 tbsp chopped parsley",
+      "Salt to taste"
+    ],
+    "steps": [
+      "Cook the spaghetti in salted water until al dente. Reserve half a cup of cooking water.",
+      "Warm the garlic and chili in olive oil over medium heat. Add tomatoes and cook until they burst.",
+      "Add the prawns and cook until opaque throughout. Toss with drained spaghetti, parsley and enough pasta water to coat the strands."
+    ]
+  },
+  {
+    "id": "pancakes",
+    "date": "2026-01-03",
+    "title": "Fluffy Buttermilk Pancakes",
+    "category": "Breakfast",
+    "minutes": 20,
+    "servings": 3,
+    "image": "assets/pancakes.webp",
+    "ingredients": [
+      "150 g flour",
+      "1 tbsp sugar",
+      "1 tsp baking powder",
+      "½ tsp baking soda",
+      "1 egg",
+      "240 ml buttermilk",
+      "2 tbsp melted butter",
+      "Fruit and maple syrup to serve"
+    ],
+    "steps": [
+      "Mix the dry ingredients. Whisk egg, buttermilk and butter separately and fold into the flour just until combined.",
+      "Pour quarter-cup portions onto a hot nonstick pan over medium heat. Flip when bubbles pop on top and cook until golden on both sides.",
+      "Stack and top with fruit and syrup."
+    ]
+  },
+  {
+    "id": "soup",
+    "date": "2026-01-02",
+    "title": "Thai Red Curry Soup",
+    "category": "Dinner",
+    "minutes": 30,
+    "servings": 4,
+    "image": "assets/soup.webp",
+    "ingredients": [
+      "2 tbsp Thai red curry paste",
+      "400 ml coconut milk",
+      "500 ml vegetable stock",
+      "1 red pepper, sliced",
+      "200 g mushrooms, sliced",
+      "250 g firm tofu, cubed",
+      "1 tbsp soy sauce",
+      "1 lime"
+    ],
+    "steps": [
+      "Fry the paste in a few spoonfuls of thick coconut milk for 2 minutes.",
+      "Stir in the remaining milk and stock. Add the vegetables and simmer for 12 minutes.",
+      "Add tofu and soy sauce. Heat through and squeeze in lime juice off the heat."
+    ]
+  },
+  {
+    "id": "matcha",
+    "date": "2026-01-01",
+    "title": "Matcha Latte",
+    "category": "Drinks",
+    "minutes": 5,
+    "servings": 1,
+    "image": "assets/matcha.webp",
+    "ingredients": [
+      "1 tsp matcha powder",
+      "50 ml hot water at 80°C",
+      "180 ml milk",
+      "1 tsp honey"
+    ],
+    "steps": [
+      "Sift the matcha into a cup. Add water and whisk briskly until foamy.",
+      "Warm and froth the milk. Stir honey into the matcha and slowly pour in the milk."
+    ]
+  }
+]
